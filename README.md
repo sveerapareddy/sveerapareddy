@@ -4,13 +4,14 @@ I work in education and public welfare in Andhra Pradesh, India. I’m intereste
 
 I’ve worked as a Welfare and Education Assistant since October 2019. I studied Mathematics, Electronics and Computer Science for my B.Sc. and trained as an educator through a B.Ed. and a Diploma in Elementary Education (D.El.Ed.).
 
-## Project in progress
+## Featured project
 
-**Education and Public Welfare Analytics Dashboard** · Planning and source review
+**[Education and Public Welfare Analytics Dashboard](https://sveerapareddy.github.io/education-welfare-analytics/)**  
+[Source code](https://github.com/sveerapareddy/education-welfare-analytics) · [Findings and recommendations](https://github.com/sveerapareddy/education-welfare-analytics/blob/main/docs/analysis.md) · [Data sources](https://github.com/sveerapareddy/education-welfare-analytics/blob/main/docs/sources.md)
 
-I’m starting with Andhra Pradesh and two rounds of India’s National Family Health Survey. I plan to compare rural and urban estimates for women’s schooling, internet use and use of a bank account. I want readers to see the survey year, the population behind each figure and the source of each comparison.
+Could an education programme in Andhra Pradesh rely on mobile delivery alone? In NFHS-6, 76.7% of urban women aged 15–49 had a mobile phone they used themselves, compared with 57.5% of rural women. That 19.2 percentage point gap makes an offline option worth testing.
 
-One distinction matters for education planning. Having used the internet once tells us little about whether someone can attend a class online every day.
+The dashboard compares schooling, internet use, personal phone use, banking and household health coverage. It combines public survey tables with Python, pandas, SQLite and Streamlit. Each chart links back to the original figures.
 
 ## What I’m learning
 
