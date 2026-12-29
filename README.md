@@ -28,10 +28,28 @@ The app retrieves relevant passages from a bilingual collection adapted from Ope
 
 What would a grade prediction miss? I explored 649 Portuguese course records from UCI and compared three classifiers. Logistic regression led in cross-validation but identified only 9 of 20 below-cutoff grades in the held-out sample. The dashboard shows how changing the threshold affects missed cases and the number of reviews.
 
+### [Fieldbook · Digital Learning Design & Evaluation Platform](https://sravani-learning-evaluation.streamlit.app/)
+
+[Source code](https://github.com/sveerapareddy/digital-learning-evaluation-platform) · [Garden activity](https://sveerapareddy.github.io/digital-learning-evaluation-platform/) · [Evaluation report](https://github.com/sveerapareddy/digital-learning-evaluation-platform/blob/main/REPORT.md)
+
+Can two gardens cover the same area but need different lengths of fence? Fieldbook lets learners test that question in English or Telugu. A second lesson explores shadows. The educator view uses 320 fictional learners to show how missing follow-up scores can change conclusions about two teaching approaches.
+
+### [School Resource Planning & Forecasting System](https://sravani-school-planning.streamlit.app/)
+
+[Source code](https://github.com/sveerapareddy/school-resource-planning-analytics) · [Budget simulator](https://sveerapareddy.github.io/school-resource-planning-analytics/) · [Executive report](https://github.com/sveerapareddy/school-resource-planning-analytics/blob/main/REPORT.md)
+
+How far does a fixed budget go when demand changes? I compared four forecasts using ten years of government-school data. In a hypothetical example, ₹45 lakh covers 980 of 1,000 learners. The 981st place requires another classroom. Try changing the budget or the growth assumption.
+
+### [Geospatial Education Accessibility Platform — Andhra Pradesh](https://sravani-school-access.streamlit.app/)
+
+[Source code](https://github.com/sveerapareddy/geospatial-education-accessibility) · [Interactive map](https://sveerapareddy.github.io/geospatial-education-accessibility/) · [Spatial analysis](https://github.com/sveerapareddy/geospatial-education-accessibility/blob/main/REPORT.md)
+
+How much can a school map tell us about access? In Nellore, 474 of 1,742 mapped settlement points were within 5 km of a mapped school. Explore what changes when you add a hypothetical site. The distances are straight lines, and missing schools can make a place look farther from a school than it is.
+
 ## What I’m learning
 
 - **Learning design** to connect bilingual explanations, practice and feedback.
 - **Python, pandas and SQL** to check source data and reproduce findings.
 - **Statistics and machine learning** to evaluate errors and explain uncertainty.
 
-These independent projects use public data and openly licensed learning materials. AI assisted with development, analysis, testing and documentation. The work does not represent the views of my employer.
+These independent projects use public data, original or openly licensed learning materials and clearly labeled simulations. AI assisted with development, analysis, testing and documentation. The work does not represent the views of my employer.
